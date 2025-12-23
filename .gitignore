@@ -1,0 +1,11 @@
+# Project place file
+/test.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+# Ignore package manager files
+/Packages/
+/ServerPackages/
+sourcemap.json
+wally.lock
